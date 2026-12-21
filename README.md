@@ -265,11 +265,12 @@ eraser.addEventListener("click", () => {
     shape.value = "freehand";
     color.value = "#ffffff";
 });
-```
+
 
 
 ## OUTPUT
-<img width="1600" height="803" alt="image" src="https://github.com/user-attachments/assets/a6e6c5a0-e499-487e-a981-f773ff0ac672" />
+<img width="1600" height="803" alt="image" src="https://github.com/user-attachments/assets/0d17fd25-af99-4cd0-ba26-bf873bc67b5f" />
+
 
 
 ## RESULT
