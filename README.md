@@ -269,8 +269,8 @@ eraser.addEventListener("click", () => {
 
 
 ## OUTPUT
+<img width="1600" height="803" alt="image" src="https://github.com/user-attachments/assets/a6e6c5a0-e499-487e-a981-f773ff0ac672" />
 
-<img width="1838" height="896" alt="image" src="https://github.com/user-attachments/assets/2ccb3668-7f8a-4693-b336-752689a2449c" />
 
 ## RESULT
 Thus the program for creating Smiley using HTML5 Canvas graphics is successfully executed.
