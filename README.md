@@ -164,9 +164,9 @@ p {
     margin-top: 15px;
     color: #aaa;
 }
-
+```
 ### script.js
-
+```
 const canvas = document.getElementById("canvas");
 const ctx = canvas.getContext("2d");
 
