@@ -265,8 +265,9 @@ eraser.addEventListener("click", () => {
 });
 
 
-
+```
 ## OUTPUT
+
 <img width="1600" height="803" alt="image" src="https://github.com/user-attachments/assets/0d17fd25-af99-4cd0-ba26-bf873bc67b5f" />
 
 
