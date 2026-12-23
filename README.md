@@ -63,11 +63,9 @@ Validate the HTML and CSS code and execute the web application in Localhost.
     </div>
 
     <script src="script.js"></script>
-</body>
-</html>
+
 ```
 ### style.css
-```
 * {
     margin: 0;
     padding: 0;
@@ -166,9 +164,9 @@ p {
     margin-top: 15px;
     color: #aaa;
 }
-```
+
 ### script.js
-```
+
 const canvas = document.getElementById("canvas");
 const ctx = canvas.getContext("2d");
 
